@@ -46,7 +46,7 @@ dependencies:
   # Bluetooth SOS relay (lib/ble/ble_sos_service.dart)
   flutter_blue_plus: ^1.36.8
   flutter_ble_peripheral: ^1.2.6
-  permission_handler: ^12.0.1
+  permission_handler: ^13.0.2
 
 dev_dependencies:
   flutter_test:
